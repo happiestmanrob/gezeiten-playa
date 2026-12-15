@@ -2,59 +2,9 @@
   "meta": {
     "location": "Playa del Inglés",
     "timezone": "Atlantic/Canary",
-    "generatedAt": "2026-12-13T20:55:25.807Z"
+    "generatedAt": "2026-12-15T00:34:31.868Z"
   },
   "days": [
-    {
-      "date": "2026-12-13",
-      "tides": [
-        {
-          "zeit": "03:10",
-          "typ": "Hochwasser",
-          "hoehe_m": 1.82
-        },
-        {
-          "zeit": "09:26",
-          "typ": "Niedrigwasser",
-          "hoehe_m": 0.39
-        },
-        {
-          "zeit": "15:32",
-          "typ": "Hochwasser",
-          "hoehe_m": 1.56
-        },
-        {
-          "zeit": "21:23",
-          "typ": "Niedrigwasser",
-          "hoehe_m": 0.45
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "tides": [
-        {
-          "zeit": "03:48",
-          "typ": "Hochwasser",
-          "hoehe_m": 1.77
-        },
-        {
-          "zeit": "10:06",
-          "typ": "Niedrigwasser",
-          "hoehe_m": 0.45
-        },
-        {
-          "zeit": "16:12",
-          "typ": "Hochwasser",
-          "hoehe_m": 1.5
-        },
-        {
-          "zeit": "22:02",
-          "typ": "Niedrigwasser",
-          "hoehe_m": 0.52
-        }
-      ]
-    },
     {
       "date": "2026-12-15",
       "tides": [
@@ -702,6 +652,56 @@
           "zeit": "20:32",
           "typ": "Niedrigwasser",
           "hoehe_m": 0.27
+        }
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "tides": [
+        {
+          "zeit": "02:51",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.96
+        },
+        {
+          "zeit": "09:05",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.26
+        },
+        {
+          "zeit": "15:10",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.71
+        },
+        {
+          "zeit": "21:03",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.31
+        }
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "tides": [
+        {
+          "zeit": "03:23",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.92
+        },
+        {
+          "zeit": "09:37",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.3
+        },
+        {
+          "zeit": "15:43",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.67
+        },
+        {
+          "zeit": "21:36",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.37
         }
       ]
     }
