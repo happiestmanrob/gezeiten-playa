@@ -2,29 +2,9 @@
   "meta": {
     "location": "Playa del Inglés",
     "timezone": "Atlantic/Canary",
-    "generatedAt": "2026-12-17T12:23:29.278Z"
+    "generatedAt": "2026-12-18T11:59:30.445Z"
   },
   "days": [
-    {
-      "date": "2026-12-17",
-      "tides": [
-        {
-          "zeit": "06:09",
-          "typ": "Hochwasser",
-          "hoehe_m": 1.59
-        },
-        {
-          "zeit": "12:39",
-          "typ": "Niedrigwasser",
-          "hoehe_m": 0.55
-        },
-        {
-          "zeit": "19:00",
-          "typ": "Hochwasser",
-          "hoehe_m": 1.44
-        }
-      ]
-    },
     {
       "date": "2026-12-18",
       "tides": [
@@ -702,6 +682,31 @@
           "zeit": "22:57",
           "typ": "Niedrigwasser",
           "hoehe_m": 0.53
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "tides": [
+        {
+          "zeit": "05:16",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.67
+        },
+        {
+          "zeit": "11:37",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.47
+        },
+        {
+          "zeit": "17:57",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.52
+        },
+        {
+          "zeit": "23:54",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.61
         }
       ]
     }
